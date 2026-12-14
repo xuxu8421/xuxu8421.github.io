@@ -95,3 +95,10 @@
 .hero-copy .hero-context{margin-top:17px}
 .hero-copy .hero-actions{margin-top:25px}
 @media(max-width:760px){.hero-academic{margin-top:20px}.hero-academic p{font-size:12px}.hero-copy .hero-context{font-size:12px}}
+/* Preserve the full illustration and all type in the English reader preview. */
+.art-reader,.case-visual-reader{background:#0b2229;display:grid;place-items:center}
+.art-reader picture,.case-visual-reader picture{display:block;width:100%;min-width:0}
+.art-reader img,.case-visual-reader img{width:100%;height:auto}
+.project-art.art-reader{height:auto;aspect-ratio:1.89}
+.case-visual.case-visual-reader{height:auto;max-width:1050px;margin-inline:auto;display:block}
+@media(max-width:540px){.case-visual.case-visual-reader{max-width:375px}.project-art.art-reader{aspect-ratio:1303/672}.project[data-project="reader"] .project-links{gap:7px 18px}}
