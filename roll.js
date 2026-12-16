@@ -1,8 +1,12 @@
 (()=>{
 const roll=[["Spain & Portugal","A profile and the thin outline of glasses against the sunset.","","sunset","",["Dusk","Quiet","Light","Alone","Travel"],"sunset glasses portrait face skyline profile 日落 黄昏 眼镜 剪影 旅行 西班牙 葡萄牙"],["United Kingdom","A street framed by a dark bus window.","","window","",["Motion","Light","Travel","Quiet"],"bus transit UK London city street exchange England 英国 伦敦 公交 巴士 窗户 城市 交换"],["Spain & Portugal","Two guitarists on a red stage.","","stage","",["Red","Night","Crowds","Light","Motion"],"flamenco music concert guitar dance rhythm show 音乐 舞蹈 弗拉门戈 吉他 西班牙 葡萄牙"],["Iceland","A breakwater below the cloud line.","","breakwater","120 mm   ƒ/4   1/800 s",["Blue","Scale","Water","Quiet","Travel","Wilderness"],"rocks mountains clouds 岩石 山 海 云 冰岛"],["","A basketball player in the light on an outdoor court.","","under-lamps","",["Sport","Night","Alone","Light","Motion"],"basketball court game 篮球 运动 球场 夜景"],["Iceland","A car beneath a green hillside.","","road","79 mm   ƒ/4   1/1000 s",["Wilderness","Quiet","Scale","Travel"],"mountain road driving field 公路 山 自驾 山路 冰岛"],["CUBAL","Teams lined up opposite each other on the court.","University basketball quarterfinals","lineup","",["Sport","Red","Crowds","Scale","Motion"],"basketball team stadium game CUBAL 篮球 比赛 球场 看台 运动"],["","A boat leaving a wake in still water.","","lake","",["Water","Quiet","Dusk","Wilderness"],"boat autumn lake 湖 水面 船 黄昏"],["Iceland","Looking out from behind a waterfall.","","falls","24 mm   ƒ/4   1/320 s",["Motion","Water","Scale","Blue","Light","Wilderness"],"waterfall cascade river landscape 瀑布 河 谷 阳光 冰岛"],["","A cyclist below a ferry on the horizon.","","coast","",["Blue","Water","Alone","Quiet","Scale","Travel"],"bike cycling cyclist person shore sea coast 海 海边 人 骑车 自行车 孤独"],["Iceland","A circle of stones beside the sea.","","stones","64 mm   ƒ/4.5   1/400 s",["Wilderness","Water","Quiet","Motion"],"black sand beach tide ocean sea 黑沙滩 海边 海浪 黑白 冰岛"],["Iceland","Floating ice and a boat below the glacier.","","glacier","120 mm   ƒ/4   1/800 s",["Water","Scale","Blue","Wilderness","Travel","Quiet"],"ice lagoon glacier snow mountains 冰湖 冰川 雪 山 蓝色 冰岛"],["Wenchang, China","Two full rooftops and laundry below them.","Before launch","roof","17:01:12",["Launch"],"wenchang launch moon chang e 文昌 月球"],["Wenchang, China","The launch glowing above the trees.","Chang’e 6 lifts off","moon","17:28:32",["Launch"],"wenchang launch moon chang e 文昌 月球"],["Belgrade, Serbia","A crescent moon and a statue above the skyline at dusk.","","bench","",[],"Serbia sunset river 多瑙河 塞尔维亚 日落 长椅"],["On film","A grainy portrait in a checked shirt at dusk.","","late-film","",[],"friend portrait film delay 胶片 朋友 两年"],["Iceland","Two people in wedding clothes walk along a black sand beach in the mist.","","wedding","",[],"wedding couple beach black sand veil red 婚礼 冰岛 黑沙滩"],["At the beach","The sun shines through the windows of a leaning tower by the water.","","morning","",[],"sunrise beach blue four 海边 日出 早起"],["London, UK","Christmas bells hang above the market.","","bells","",[],"Apple Market Covent Garden London Christmas proposal United Kingdom 英国 圣诞 求婚"],["England","Boys with sports bags and footballs pass a window.","","one-day","",[],"school English Britain England United Kingdom 英国 男校 校园"],["Iceland","A portrait against a glacier and a dark field of stones.","","twenty","",[],"solo travel portrait ice alone Iceland 冰岛 独行 二十岁"],["Reykjavík, Iceland","A swan’s neck and its reflection make a heart in the water.","","swan","",[],"Reykjavik swan heart reflection 天鹅 爱心 倒影 冰岛 雷克雅未克"],["Stockholm, Sweden","A couple sitting on a rocky hill beneath a wide stretch of cloudy sky.","","hill","",["Seatmate","Quiet","Travel"],"bus stranger student couple hill path stockholm sweden 瑞典 斯德哥尔摩 山顶 情侣 巴士 留学生"],["On campus","A bridge reflected in a lake, framed in the screen of a camera.","","detour","",["Detour","Water"],"lunch long way campus class friends bridge lake 午饭 午饭前多走一段 午餐 朋友 湖 相机 绕远路"]],words=[["Seatmate","Seatmate"],["Detour","Detour"],["Motion","End credits"],["Travel","Two years"],["Blue","4 a.m."],["Crowds","Plus one"],["Alone","Twenty"],["Quiet","Look twice"],["Dusk","A bench"],["Launch","Admission"],["Light","One day"],["Night","Outside"],["Red","Red"],["Sport","Courtside"],["Scale","Last light"]]
-const stories17={"0":["Last light","Spain and Portugal","When I wrote about my semester abroad, I gave the trip through Spain and Portugal exactly one line. I said I’d finally caught up on three months of missed sunshine.","By December I’d gotten used to London going dark at four. A few days further south and suddenly there was enough light at the end of the day to stand around and watch it go."],"1":["End credits","London, England","I’m pretty sure I’d just come out of my last class in England. I was on the bus, looking out through this window, and little scenes from the past three months started playing back in my head.","The fire alarm at eight in the morning, all of us out there in our pajamas. The number 91 that took forever to come. All the dinners we cooked together.","For a few stops it felt like the end of a film."],"2":["Red","Spain and Portugal","There’s a flamenco performance tucked in among my photos from Spain and Portugal. I was sitting a few rows back, as you can probably tell from the heads in the way.","The dancers were lit in red. Off to one side, two guitarists sat back to back in a pool of white light. The way the light fell, they were the first people I saw when I looked at this picture again."],"4":["Courtside","After dinner","This court reminds me of the summers we used to spend playing football at my old school. Nobody made plans. After dinner we’d all turn up, leave our bottles of fizzy salt soda by the goal and play until late.","One summer the older kids didn’t come back. I remember missing them. A few years later I was playing basketball somewhere else, and I’d quietly stopped showing up too."],"12":["Admission","Wenchang, China","While I was waiting for the launch in Wenchang, I started looking at the roofs. People were packed shoulder to shoulder up there. You can still see the laundry hanging below them.","Some families near the launch site sell spots on their rooftops. If you count the people on just one of those buildings, you start to get a sense of how much a family could make on a single launch day."],"13":["Liftoff","Wenchang, China","I checked the times on the two pictures I took in Wenchang. The one of the rooftops was at 5:01. This one, with Chang’e 6 already above the trees, was at 5:28.","Twenty-seven minutes separate those pictures. I’d come all that way to see the launch, and here I am still thinking about how much the neighbors made selling tickets to their roofs."],"14":["A bench","Belgrade, Serbia","During my exchange in England, I turned Reading Week into Traveling Week. One evening in Belgrade I walked up the hill in the park on my own and found a bench overlooking the Danube.","I sat there waiting for the sun to set. When I wrote about that year, I put this evening right next to the morning my friends and I ran to catch a sunrise. I like remembering the two together."],"15":["Two years","On film","A friend took this photo of me on film. It took two years to reach me.","I think I felt those two years most when I thought about who was behind the camera. By the time I saw the photo, my friend had already started working. There I was, still in that checked shirt, looking straight at them."],"16":["Plus one","Iceland","I was walking along a black sand beach in Iceland when I came across a couple having their wedding photos taken. I got one shot of them walking by.","She’s holding up the hem of her dress. He’s got a bright red jacket in his hands. Behind them, the mist is so thick that the hill disappears halfway up.","There they are, on their wedding day, in the middle of my pictures from Iceland."],"17":["4 a.m.","By the sea","We got up while it was still dark and caught a bus to the beach a little after four. I remember running with my friends to catch the sunrise.","My favorite part of this picture is how much of it is still blue. There’s just a thin line of gold above the water, and the windows of that crooked tower have all lit up."],"18":["Outside","Apple Market, London","In December it got dark around four in London. I was grateful for anything with Christmas lights on it by then, and Apple Market had these enormous gold bells hanging from the ceiling.","The part I remember best happened just outside. Someone was proposing. I have a photograph of the bells and a very clear memory of what was going on beyond the frame."],"19":["One day","England","Thanks to a friend, I got to spend a day at a boys’ school in England. It felt strange to drop into a school routine that everyone around me knew by heart.","I like this moment through the window. The boys are coming down the path in little groups, chatting and carrying their sports bags. The guy out in front has a football tucked under each arm."],"20":["Twenty","Iceland","I was twenty when I took this trip to Iceland on my own. That’s me in the black coat, camera hanging by my side.","I’ve asked myself a few times whether I’d still take pictures if I could never post them anywhere. My honest answer is that it depends.","In Iceland I kept finding things I wanted a picture of, even if I was going to be the only person who ever saw it."],"21":["Look twice","Reykjavík, Iceland","In Reykjavík I caught a swan dipping its beak into the water. There’s a little heart just where its neck meets the surface.","Usually it takes two swans facing each other to make that shape. This one managed it with its own reflection. Even the ripples seem to have missed that one little patch of water."],"22":["Seatmate","Stockholm, Sweden","I was traveling alone in Stockholm. An international student sat down next to me on the bus, and I asked him if he knew a place most visitors missed.","He suggested a hill. To get there I had to follow a few muddy paths between people’s houses. At the top, the whole city opened up below me. A couple was sitting on the rocks, taking it all in.","I went up there for a view of Stockholm and somehow left the entire city out of the picture."],"23":["Detour","On the way to lunch","“East or west?”","My two friends and I would have this discussion after class on our way to lunch. Most days we went east. It took us past the grass and the lake, and it took a little longer.","That spring I could barely tell you what I’d done all week. I’d finish one assignment and start on the next. I do remember how nice it felt to waste a little time together on purpose."]}
+const stories17={"0":["Last light","Spain and Portugal","When I wrote about my semester abroad, I gave the trip through Spain and Portugal exactly one line. I said I’d finally caught up on three months of missed sunshine.","By December I’d gotten used to London going dark at four. A few days further south and suddenly there was enough light at the end of the day to stand around and watch it go."],"1":["End credits","London, England","I’m pretty sure I’d just come out of my last class in England. I was on the bus, looking out through this window, and little scenes from the past three months started playing back in my head.","The fire alarm at eight in the morning, all of us out there in our pajamas. The number 91 that took forever to come. All the dinners we cooked together.","For a few stops it felt like the end of a film."],"2":["Red","Spain and Portugal","There’s a flamenco performance tucked in among my photos from Spain and Portugal. I was sitting a few rows back, as you can probably tell from the heads in the way.","The dancers were lit in red. Off to one side, two guitarists sat back to back in a pool of white light. The way the light fell, they were the first people I saw when I looked at this picture again."],"4":["Courtside","After dinner","This court reminds me of the summers we used to spend playing football at my old school. Nobody made plans. After dinner we’d all turn up, leave our bottles of fizzy salt soda by the goal and play until late.","One summer the older kids didn’t come back. I remember missing them. A few years later I was playing basketball somewhere else, and I’d quietly stopped showing up too."],"12":["Admission","Wenchang, China","At 5:01, the rooftops in Wenchang were packed. You can still see the laundry drying below. Twenty-seven minutes later, I caught Chang’e 6 rising above the trees.","Some families charge for a spot on their roof on launch days. I keep going back to that first photo, counting heads and doing the math."],"14":["A bench","Belgrade, Serbia","During my exchange in England, I turned Reading Week into Traveling Week. One evening in Belgrade I walked up the hill in the park on my own and found a bench overlooking the Danube.","I sat there waiting for the sun to set. When I wrote about that year, I put this evening right next to the morning my friends and I ran to catch a sunrise. I like remembering the two together."],"15":["Two years","On film","A friend took this photo of me on film. It took two years to reach me.","I think I felt those two years most when I thought about who was behind the camera. By the time I saw the photo, my friend had already started working. There I was, still in that checked shirt, looking straight at them."],"16":["Plus one","Iceland","I was walking along a black sand beach in Iceland when I came across a couple having their wedding photos taken. I got one shot of them walking by.","She’s holding up the hem of her dress. He’s got a bright red jacket in his hands. Behind them, the mist is so thick that the hill disappears halfway up.","There they are, on their wedding day, in the middle of my pictures from Iceland."],"17":["4 a.m.","By the sea","We got up while it was still dark and caught a bus to the beach a little after four. I remember running with my friends to catch the sunrise.","My favorite part of this picture is how much of it is still blue. There’s just a thin line of gold above the water, and the windows of that crooked tower have all lit up."],"18":["Outside","Apple Market, London","In December it got dark around four in London. I was grateful for anything with Christmas lights on it by then, and Apple Market had these enormous gold bells hanging from the ceiling.","The part I remember best happened just outside. Someone was proposing. I have a photograph of the bells and a very clear memory of what was going on beyond the frame."],"19":["One day","England","Thanks to a friend, I got to spend a day at a boys’ school in England. It felt strange to drop into a school routine that everyone around me knew by heart.","I like this moment through the window. The boys are coming down the path in little groups, chatting and carrying their sports bags. The guy out in front has a football tucked under each arm."],"20":["Twenty","Iceland","I was twenty when I took this trip to Iceland on my own. That’s me in the black coat, camera hanging by my side.","I’ve asked myself a few times whether I’d still take pictures if I could never post them anywhere. My honest answer is that it depends.","In Iceland I kept finding things I wanted a picture of, even if I was going to be the only person who ever saw it."],"21":["Look twice","Reykjavík, Iceland","In Reykjavík I caught a swan dipping its beak into the water. There’s a little heart just where its neck meets the surface.","Usually it takes two swans facing each other to make that shape. This one managed it with its own reflection. Even the ripples seem to have missed that one little patch of water."],"22":["Seatmate","Stockholm, Sweden","I was traveling alone in Stockholm. An international student sat down next to me on the bus, and I asked him if he knew a place most visitors missed.","He suggested a hill. To get there I had to follow a few muddy paths between people’s houses. At the top, the whole city opened up below me. A couple was sitting on the rocks, taking it all in.","I went up there for a view of Stockholm and somehow left the entire city out of the picture."],"23":["Detour","On the way to lunch","“East or west?”","My two friends and I would have this discussion after class on our way to lunch. Most days we went east. It took us past the grass and the lake, and it took a little longer.","That spring I could barely tell you what I’d done all week. I’d finish one assignment and start on the next. I do remember how nice it felt to waste a little time together on purpose."]}
 
-const routes17={"Seatmate":[22],"Detour":[23],"Motion":[1],"Travel":[15],"Blue":[17],"Crowds":[16],"Alone":[20],"Quiet":[21],"Dusk":[14],"Launch":[12,13],"Light":[19],"Night":[18],"Red":[2],"Sport":[4],"Scale":[0]},selection17=[22,23,1,15,17,16,20,21,14,12,13,19,18,2,4,0]
+const routes17={"Seatmate":[22],"Detour":[23],"Motion":[1],"Travel":[15],"Blue":[17],"Crowds":[16],"Alone":[20],"Quiet":[21],"Dusk":[14],"Launch":[12],"Light":[19],"Night":[18],"Red":[2],"Sport":[4],"Scale":[0]},selection17=[22,23,1,15,17,16,20,21,14,12,19,18,2,4,0]
+// Keep the exposures as individual files, but use one story everywhere.
+const wenchang=[12,13]
+const storyId=n=>n===wenchang[1]?wenchang[0]:n
+const uniqueStories=indices=>[...new Set(indices.map(storyId))]
 const file=n=>'assets/'+roll[n][3]+'.jpg'
 const q=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],on=(s,f)=>q(s).addEventListener('click',f)
 const camera=q('#viewer'),lcd=q('#lcd'),keywords=all('.bank8 button'),dlg=q('#light8'),stack=q('.frames9'),frame=q('.mount9'),small=matchMedia('(max-aspect-ratio: 1/1)'),reduced=matchMedia('(prefers-reduced-motion:reduce)')
@@ -57,14 +61,14 @@ function find(open){
 on('#list',()=>find(search.hidden))
 on('#search8 button[type=button]',()=>{find(false);q('#list').focus({preventScroll:true})})
 const matches=key=>roll.flatMap((a,i)=>a[5].includes(key)?[i]:[])
-const aliases={'冰岛':'iceland','英国':'united kingdom','伦敦':'london','西班牙':'spain','葡萄牙':'portugal','篮球':'sport','独处':'alone','水':'water','夜晚':'night','红':'red','日落':'sunset','蓝':'blue','楼顶':'launch','文昌':'wenchang','海':'water','光':'light'}
+const aliases={liftoff:'launch','发射':'launch','嫦娥六号':'launch','冰岛':'iceland','英国':'united kingdom','伦敦':'london','西班牙':'spain','葡萄牙':'portugal','篮球':'sport','独处':'alone','水':'water','夜晚':'night','红':'red','日落':'sunset','蓝':'blue','楼顶':'launch','文昌':'wenchang','海':'water','光':'light'}
 search.onsubmit=e=>{
  e.preventDefault();let s=term.value.toLowerCase().trim();if(!s)return term.focus()
  const alt=Object.hasOwn(aliases,s)?aliases[s]:s
  const n=words.findIndex(([k,v])=>v.toLowerCase()===alt||k.toLowerCase()===alt)
  if(n!==-1){choose(n);draw();return}
  const found=roll.flatMap((a,i)=>[a[0],a[1],a[6],...stories17[i]||[],...a[5]].join(' ').toLowerCase().includes(alt)?[i]:[])
- if(found.length)open(found,term.value.trim())
+ if(found.length)open(uniqueStories(found),term.value.trim())
  else{search.querySelector('output').textContent='Try Iceland, basketball or red.';term.select()}
 }
 const mini9=n=>'assets/mini-'+roll[n][3]+'.jpg'
@@ -310,7 +314,7 @@ for(const el of [q('#launch'),stack]){
 // A separate print viewer keeps the gallery in About independent of the camera.
 const paperPrints=(()=>{
  const dates20={"0":["2024-12","Dec 2024"],"1":["2024","2024"],"2":["2024-12","Dec 2024"],"3":["2023-08","Aug 2023"],"5":["2023-08","Aug 2023"],"6":["2023-06-03","Jun 3, 2023"],"8":["2023-08","Aug 2023"],"10":["2023-08","Aug 2023"],"11":["2023-08","Aug 2023"],"12":["2024-05-03","May 3, 2024"],"13":["2024-05-03","May 3, 2024"],"14":["2024-11","Nov 2024"],"16":["2023-08-13","Aug 13, 2023"],"17":["2024-12","Dec 2024"],"18":["2024-12-04","Dec 4, 2024"],"19":["2024-10","Oct 2024"],"20":["2023-08","Aug 2023"],"21":["2023-08","Aug 2023"],"22":["2023-08","Aug 2023"],"23":["2024-04-09","Apr 9, 2024"]}
- const titles=['Afterglow','A window seat','Under red lights','The breakwater','Under the lamps','On the road','Across the court','The wake','Behind the falls','Passing by','A circle of stones','A small boat','Up on the roof','Liftoff']
+ const titles=['Afterglow','A window seat','Under red lights','The breakwater','Under the lamps','On the road','Across the court','The wake','Behind the falls','Passing by','A circle of stones','A small boat','Up on the roof','Chang’e 6']
  for(const [k,v] of Object.entries(stories17))titles[+k]=v[0]
  const notes=['Spain & Portugal','A bus in the UK','Two guitars, back to back','Iceland','The outdoor court at night','Iceland','CUBAL quarterfinals','A boat on the lake','Iceland','A bicycle and a ferry','Iceland','Iceland','Wenchang, China','Chang’e 6, Wenchang']
  for(const [k,v] of Object.entries(stories17))notes[+k]=v[1]
@@ -320,6 +324,7 @@ const paperPrints=(()=>{
  const pane=q('#paper14'),table=q('.table14'),stage=q('#stage14'),gallery=q('#sheet14'),grid=q('#sheet14>div')
  const large=q('#large14'),frames=q('#frames14'),prev=q('#prev14'),next=q('#next14'),exit=q('#exit14')
  const status=q('#status14'),backBtn=q('#back14'),bar=q('#paper14 .tools14')
+ let enlargedPhoto=null
  let view='print',origin,front,swipe=null,mute=false,serial=0,backIndex=0
  const focus=el=>el?.focus({preventScroll:true})
  const make=(tag,cls,txt='')=>{const el=document.createElement(tag);el.className=cls;el.textContent=txt;return el}
@@ -344,9 +349,11 @@ const paperPrints=(()=>{
    exit.title=exit.getAttribute('aria-label')
    pane.dataset.view=view
  }
- function full(){
+ function full(n=pool[cur]){
    if(mute)return
-   const n=pool[cur],im=picture(n)
+   enlargedPhoto=n
+   const im=picture(n)
+   status.textContent=roll[n][1]
    mode('full')
    const frame=make('span','zoom19')
    large.style.setProperty('--natural14',Math.max(420,pixels10[n])+'px')
@@ -354,21 +361,22 @@ const paperPrints=(()=>{
    frame.append(im);large.replaceChildren(frame);focus(large)
    run9(frame,[{opacity:.45,transform:'scale(.94)'},{opacity:1,transform:'none'}],235)
  }
+ const printRatio=n=>n===wenchang[0]?shapes[n]*2/.986:shapes[n]
  function show(n,dir=0,fromCamera=false){
-   const i=++serial,s=stories17[n],isTall=shapes[n]<1
+   const pair=n===wenchang[0]
+   const i=++serial,s=stories17[n],isTall=printRatio(n)<1
    const refocus=stage.contains(document.activeElement)||view!=='print'
    mode('print')
    stage.style.opacity=''
    stage.classList.toggle('vertical19',isTall)
    stage.classList.toggle('solo19',!s)
-   stage.style.setProperty('--ratio19',shapes[n])
+   stage.style.setProperty('--ratio19',printRatio(n))
    stage.style.setProperty('--tilt19',(Math.sign(tilts[n])*.56-1.25)+'deg')
    stage.style.setProperty('--limit19',Math.min(1220,pixels10[n]/Math.min(devicePixelRatio||1,1.5))+'px')
    const frame=make('div','frame19')
-   front=make('button','print19')
-   front.type='button';front.setAttribute('aria-label','Enlarge '+titles[n])
-   const img=picture(n),mount=make('span','mount19'),where=make('span','place19',s?.[1]||notes[n]||titles[n])
-   mount.append(img)
+   const print=make(pair?'div':'button',pair?'print19 diptych27':'print19')
+   const mount=make('span','mount19')
+   const where=make('span','place19',s?.[1]||notes[n]||titles[n])
    const caption=make('span','caption20')
    caption.append(where)
    const stamp=dates20[n]
@@ -376,12 +384,23 @@ const paperPrints=(()=>{
     const date=make('time','date20',stamp[1])
     date.dateTime=stamp[0]
     caption.append(date)
-    front.setAttribute('aria-label','Enlarge '+titles[n])
-    front.setAttribute('aria-description',[where.textContent,stamp[1]].join(', '))
    }
-   front.append(mount,caption)
-   front.onclick=full
-   frame.append(front)
+   const photos=pair?wenchang:[n]
+   const images=photos.map(k=>{
+    const button=pair?make('button','exposure27'):print
+    button.type='button'
+    if(pair)mount.append(button)
+    const img=picture(k)
+    ;(pair?button:mount).append(img)
+    button.dataset.exposure=String(k)
+    button.setAttribute('aria-label','Enlarge '+(pair?roll[k][2]:titles[k]))
+    if(stamp)button.setAttribute('aria-description',[where.textContent,stamp[1],pair?roll[k][4].slice(0,5):''].filter(Boolean).join(', '))
+    button.onclick=()=>full(k)
+    if(k===n)front=button
+    return img
+   })
+   print.append(mount,caption)
+   frame.append(print)
    const page=make('div','page19')
    if(s){
      page.append(make('h3','word19',s[0]))
@@ -389,7 +408,7 @@ const paperPrints=(()=>{
    }
    stage.replaceChildren(frame,...s?[page]:[])
    pane.setAttribute('aria-label',s?s[0]+' in photographs':titles[n])
-   status.textContent=[titles[n],s?.[1],roll[n][1]].filter(Boolean).join('. ')
+   status.textContent=[titles[n],s?.[1],...photos.map(k=>roll[k][1])].filter(Boolean).join('. ')
    prev.hidden=next.hidden=pool.length<2
    if(refocus)focus(front)
    table.scrollTop=0
@@ -410,31 +429,39 @@ const paperPrints=(()=>{
     if(s)run9(page,[{transform:small?'translate3d(0,-22%,0)':'translate3d(-26%,0,0)',opacity:0},{transform:'none',opacity:1}],start?460:320,start?155:60)
     if(fromCamera)run9(bar,[{opacity:0},{opacity:1}],240,250)
    }
-   if(img.complete&&img.naturalWidth)reveal()
+   if(images.every(img=>img.complete&&img.naturalWidth))reveal()
    else{
     stage.style.opacity='0'
     const ready=()=>{if(i===serial){stage.style.opacity='';reveal()}}
-    img.decode().then(ready,ready)
+    Promise.allSettled(images.map(img=>img.decode())).then(ready)
    }
  }
  function go(index,dir=0,opening=false){
+   if(view==='full'&&pool[cur]===wenchang[0]){
+    if(dir>0&&enlargedPhoto===wenchang[0])return full(wenchang[1])
+    if(dir<0&&enlargedPhoto===wenchang[1])return full(wenchang[0])
+   }
    cur=mod(index,pool.length)
-   if(view==='full')full()
+   if(view==='full')full(dir<0&&pool[cur]===wenchang[0]?wenchang[1]:pool[cur])
    else show(pool[cur],dir,opening)
  }
  function contact(){
    if(mute)return
    mode('all')
-   const set=[...new Set([...pool,...selection17,...roll.map((_,i)=>i)])]
+   const set=uniqueStories([...pool,...selection17,...roll.map((_,i)=>i)])
    grid.style.setProperty('--cols14',4)
    grid.style.setProperty('--sheet-h14','29dvh')
    set.forEach((n,index)=>{
-    const chip=make('button','chip14'+(shapes[n]<1?' tall14':''))
+    const chip=make('button','chip14'+(printRatio(n)<1?' tall14':''))
     chip.type='button'
-    chip.style.setProperty('--shape14',1/(.94/shapes[n]+.158))
-    chip.style.setProperty('--ratio14',shapes[n])
+    chip.style.setProperty('--shape14',1/(.94/printRatio(n)+.158))
+    chip.style.setProperty('--ratio14',printRatio(n))
     chip.style.setProperty('--tilt14',tilts[n]+'deg')
-    const window=make('span','scene14');window.append(picture(n,true))
+    const window=make('span','scene14')
+    if(n===wenchang[0]){
+     window.classList.add('pair27')
+     for(const k of wenchang)window.append(picture(k,true))
+    }else window.append(picture(n,true))
     chip.setAttribute('aria-label','Open '+titles[n])
     chip.append(window,make('span','name14',titles[n]))
     if(n===pool[cur]){backIndex=index;chip.setAttribute('aria-current','true')}
@@ -453,7 +480,10 @@ const paperPrints=(()=>{
  }
  function back(){
    if(view==='all'){mode('print');focus(frames)}
-   else if(view==='full'){show(pool[cur]);focus(front)}
+   else if(view==='full'){
+    show(pool[cur])
+    focus(stage.querySelector('[data-exposure="'+enlargedPhoto+'"]')||front)
+   }
    else pane.close()
  }
  function step(d){
@@ -462,7 +492,7 @@ const paperPrints=(()=>{
      chips[mod((now<0?backIndex:now)+d,chips.length)].focus()
      return
    }
-   if(pool.length>1)go(cur+d,d)
+   if(pool.length>1||(view==='full'&&pool[cur]===wenchang[0]))go(cur+d,d)
  }
  exit.onclick=back;backBtn.onclick=back;frames.onclick=contact
  prev.onclick=()=>step(-1);next.onclick=()=>step(1)
@@ -505,4 +535,8 @@ const paperPrints=(()=>{
 
 })()
 choose(choice)
+if(location.hash.toLowerCase()==='#admission'){
+ choose(words.findIndex(([key])=>key==='Launch'))
+ draw()
+}
 })()
