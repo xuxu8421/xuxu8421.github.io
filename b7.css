@@ -57,8 +57,9 @@
 .go7{position:absolute;bottom:6%;left:6%;width:9cqw;height:9cqw;display:grid;place-items:center;color:#1d211d;background:#fffdf0;border-radius:50%;font-size:4cqw;transition:rotate .32s;z-index:2}
 .cover7:hover .go7{rotate:45deg}
 #openReplay{background:linear-gradient(140deg,#131e42,#375d84 78%,#86a5be)}
-.clock7{position:absolute;top:14%;left:5%;font:450 16cqw/1.15 var(--mono);letter-spacing:-.09em;color:#e1eeff}
-.clock7 span{color:#a4cdd8}
+#openReplay .onPaper7{color:#f7fbff;font-size:clamp(9px,3.25cqw,17px);white-space:nowrap}
+.sleepTitle{position:absolute;top:18.3%;left:5.5%;font:445 15.8cqw/1 var(--book);letter-spacing:-.061em;color:#fffef0}
+.sleepTitle i{font-weight:410;color:#c4e3ff}
 #openReplay img{width:115%;max-width:none;position:absolute;top:43%;left:14%;rotate:-7deg;border-radius:1.5cqw;box-shadow:0 4px 24px #0d16388c;transition:.6s cubic-bezier(.2,.8,.26,1)}
 #openReplay:hover img{translate:-6% -4%;rotate:-3deg}
 .casecap7{padding:21px 1% 22px 0;display:flex;flex-direction:column;align-items:flex-start;flex:1}

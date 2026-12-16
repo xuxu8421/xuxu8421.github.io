@@ -156,8 +156,8 @@ one('#openReplay').onclick=()=>{
  const b={dataset:{file:'Replay'}}
  const f=document.createElement('iframe')
  f.title='Simulated sleep signals';f.sandbox='allow-scripts'
- f.src='assets/'+b.dataset.file+'.html'
- modal('Sleep research console',f)
+ f.src='assets/'+b.dataset.file+'.html?v=deepdream'
+ modal('DeepDream · Sleep apnea research',f)
 }
 let current=null
 demos.forEach(b=>b.addEventListener('click',()=>{
