@@ -271,6 +271,25 @@
 
 body{background:#f8f7f3;color:#232527;font-family:system-ui}#export{display:none}article.wrap.case{padding:14px 0 60px}.console#replay{margin-top:10px}section#problem{padding-top:5px}#replay button{cursor:pointer} h2{letter-spacing:-.04em}a[href^="index"]{display:none}
 .eyebrow,.reader-visual small,.case-facts small{letter-spacing:normal!important}
+
+/* Competition results belong to the projects listed in each row. */
+.sleep .honors{margin:42px 0 0;border-top:1px solid var(--line);padding:26px 0 0;scroll-margin-top:12px}
+.sleep .honors h2{font-size:clamp(25px,3vw,36px);font-weight:700;line-height:1.18;letter-spacing:-.04em;margin:0 0 19px}
+.sleep .honors ul{list-style:none;padding:0;margin:0}
+.sleep .honors li{display:grid;grid-template-columns:18% 21% 1fr;align-items:baseline;gap:8px;padding:17px 0;border-top:1px solid var(--line);line-height:1.45}
+.sleep .honors strong{color:#183858;font-size:19px;letter-spacing:-.025em}
+.sleep .honors .project{font-weight:600;font-size:15px}
+.sleep .honors .event{color:#3d4d64;font-size:16px}
+.sleep .honors small{display:block;color:#536276;font-size:14px;margin-top:3px}
+.sleep .honors a{color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#9aabbf}
+.sleep .honors a:hover{color:var(--blue)}
+@media(max-width:700px){
+  .sleep .honors{margin-top:27px;padding-top:21px}
+  .sleep .honors li{grid-template-columns:1fr auto;gap:5px 12px}
+  .sleep .honors .event{grid-column:1/-1;font-size:15px}
+  .sleep .honors strong{font-size:18px}
+  .sleep .honors .project{font-size:14px}
+}
 </style><body><article class="case wrap sleep"><section id="replay" class="console" aria-labelledby="session-title">
   <header class="instrument">
     <svg class="instrument-mark" viewBox="0 0 42 36" width="39" height="34" aria-hidden="true"><path stroke="currentColor" stroke-width="3" stroke-linecap="round" fill="none" d="M2 15v6m6-11v16M14 4v28m6-21v14M26 7v22m6-17v12m6-9v6"/></svg>
@@ -317,9 +336,17 @@ body{background:#f8f7f3;color:#232527;font-family:system-ui}#export{display:none
   <div><small>My work</small><strong>Earbud prototyping, sensor integration, real-time processing and session replay</strong></div>
   <div><small>Original application</small><strong>Python · FastAPI · Vue · WebSocket · BLE · TensorFlow</strong></div>
 </div>
+<section id="awards" class="honors" aria-labelledby="honors-title">
+  <h2 id="honors-title">Team awards at Tsinghua</h2>
+  <ul>
+    <li><strong>First prize</strong><span class="project">DeepDream</span><div class="event">Clinical Medicine Translation and Innovation Competition</div></li>
+    <li><strong>Third prize</strong><span class="project">DeepDream</span><div class="event">Medical Engineering Innovation Competition<small>One of eight finalists in the technology transfer track</small></div></li>
+    <li><strong>Third place</strong><span class="project">FacePhys</span><div class="event">Kunshan Cup Entrepreneurship Competition<small>Seed track · 206 entries · Awarded after my internship</small></div></li>
+  </ul>
+</section>
 <div class="case-body">
   <aside aria-label="Case sections">
-    <a href="#replay">Session replay</a><a href="#problem">The research question</a>
+    <a href="#replay">Session replay</a><a href="#awards">Team awards</a><a href="#problem">The research question</a>
     <a href="#decisions">When a signal drops</a><a href="#implementation">Behind the console</a><a href="#results">Prototype and limits</a>
   </aside>
   <div class="case-narrative">
@@ -328,7 +355,6 @@ body{background:#f8f7f3;color:#232527;font-family:system-ui}#export{display:none
       <p>Our team at Tsinghua worked with Beijing Tsinghua Changgung Hospital to study obstructive sleep apnea (OSA). I helped prototype the earbuds and built the console that records when a sound plays and how the sleeper moves.</p>
       <p>We wanted to study whether people changed position after a sound cue. The next morning, a researcher needed to see exactly which signals the controller had received and when it had acted.</p>
       <p>In the example above, the participant is on their back when the first snore is detected. A second bout arrives during the eight-second wait. At 02:14:30, the controller plays the cue and starts watching for a change in position. The chest band registers a turn eight seconds after playback began.</p>
-      <p>Our sleep earbud project, DeepDream, was one of eight finalists in the technology transfer track of Tsinghua University’s 2025 medical engineering innovation competition.</p>
       <a class="text-link" href="#replay" data-seek="22">Review the first detection ↗</a>
     </section>
     <section id="decisions">

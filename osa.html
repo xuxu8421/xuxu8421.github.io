@@ -1,4 +1,4 @@
-<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="I built a console to trace sound cues back to the signals that triggered them. Replay one simulated minute of our sleep apnea research."><meta name="theme-color" content="#f4f6fa"><title>DeepDream · Sleep apnea research at Tsinghua · Kelvin Xu</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=20261101-introduction"><script src="app.js?v=20261029-refined" defer></script><link rel="canonical" href="https://xuxu8421.github.io/osa.html"><meta property="og:url" content="https://xuxu8421.github.io/osa.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Sizhang Xu"><meta property="og:title" content="DeepDream · Sleep apnea research at Tsinghua · Kelvin Xu"><meta property="og:description" content="I built a console to trace sound cues back to the signals that triggered them. Replay one simulated minute of our sleep apnea research."><link rel="stylesheet" href="research.css?v=20261214-replay"><meta property="og:image" content="https://xuxu8421.github.io/assets/osa-replay.jpg"><script defer src="osa-replay.js?v=20261214-replay"></script></head><body><a class="skip" href="#main">Skip to content</a><header class="nav wrap"><a class="wordmark" href="index.html" aria-label="Sizhang Xu home">sizhang<span>.xu</span></a><nav aria-label="Main navigation"><a href="index.html#experience">Experience</a><a href="index.html#work">Work</a><a href="index.html#resume">Resume</a><a class="contact-link" href="mailto:sizhangx@uw.edu">Contact</a></nav></header><main id="main">
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="I built a console to trace sound cues back to the signals that triggered them. Replay one simulated minute of our sleep apnea research."><meta name="theme-color" content="#f4f6fa"><title>DeepDream · Sleep apnea research at Tsinghua · Kelvin Xu</title><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="styles.css?v=20261101-introduction"><script src="app.js?v=20261029-refined" defer></script><link rel="canonical" href="https://xuxu8421.github.io/osa.html"><meta property="og:url" content="https://xuxu8421.github.io/osa.html"><meta property="og:type" content="website"><meta property="og:site_name" content="Sizhang Xu"><meta property="og:title" content="DeepDream · Sleep apnea research at Tsinghua · Kelvin Xu"><meta property="og:description" content="I built a console to trace sound cues back to the signals that triggered them. Replay one simulated minute of our sleep apnea research."><link rel="stylesheet" href="research.css?v=20261216-team"><meta property="og:image" content="https://xuxu8421.github.io/assets/osa-replay.jpg"><script defer src="osa-replay.js?v=20261214-replay"></script></head><body><a class="skip" href="#main">Skip to content</a><header class="nav wrap"><a class="wordmark" href="index.html" aria-label="Sizhang Xu home">sizhang<span>.xu</span></a><nav aria-label="Main navigation"><a href="index.html#experience">Experience</a><a href="index.html#work">Work</a><a href="index.html#resume">Resume</a><a class="contact-link" href="mailto:sizhangx@uw.edu">Contact</a></nav></header><main id="main">
 <article class="case wrap sleep">
 <a class="back-link" href="index.html#work">All work</a>
 <header class="case-header">
@@ -53,9 +53,17 @@
   <div><small>My work</small><strong>Earbud prototyping, sensor integration, real-time processing and session replay</strong></div>
   <div><small>Original application</small><strong>Python · FastAPI · Vue · WebSocket · BLE · TensorFlow</strong></div>
 </div>
+<section id="awards" class="honors" aria-labelledby="honors-title">
+  <h2 id="honors-title">Team awards at Tsinghua</h2>
+  <ul>
+    <li><strong>First prize</strong><span class="project">DeepDream</span><div class="event"><a href="https://www.scm.tsinghua.edu.cn/info/1051/3186.htm">Clinical Medicine Translation and Innovation Competition</a></div></li>
+    <li><strong>Third prize</strong><span class="project">DeepDream</span><div class="event"><a href="https://www.tsinghua.edu.cn/info/1177/123364.htm">Medical Engineering Innovation Competition</a><small>One of eight finalists in the technology transfer track</small></div></li>
+    <li><strong>Third place</strong><span class="project">FacePhys</span><div class="event"><a href="https://www.tsinghua.edu.cn/info/1177/123333.htm">Kunshan Cup Entrepreneurship Competition</a><small>Seed track · <a href="https://www.tsinghua.edu.cn/xtw/info/1014/1112.htm">206 entries</a> · Awarded after my internship</small></div></li>
+  </ul>
+</section>
 <div class="case-body">
   <aside aria-label="Case sections">
-    <a href="#replay">Session replay</a><a href="#problem">The research question</a>
+    <a href="#replay">Session replay</a><a href="#awards">Team awards</a><a href="#problem">The research question</a>
     <a href="#decisions">When a signal drops</a><a href="#implementation">Behind the console</a><a href="#results">Prototype and limits</a>
   </aside>
   <div class="case-narrative">
@@ -63,7 +71,6 @@
       <p class="eyebrow">RESEARCH WORKFLOW</p><h2>Why did the sound play?</h2>
       <p>We wanted to study whether people changed position after a sound cue. The next morning, a researcher needed to see exactly which signals the controller had received and when it had acted.</p>
       <p>In the example above, the participant is on their back when the first snore is detected. A second bout arrives during the eight-second wait. At 02:14:30, the controller plays the cue and starts watching for a change in position. The chest band registers a turn eight seconds after playback began.</p>
-      <p>Our sleep earbud project, DeepDream, was one of eight finalists in the technology transfer track of Tsinghua University’s 2025 medical engineering innovation competition.</p>
       <a class="text-link" href="#replay" data-seek="22">Review the first detection ↗</a>
     </section>
     <section id="decisions">

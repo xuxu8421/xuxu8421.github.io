@@ -164,3 +164,22 @@
   .report .case-intro{font-size:17px}
   .report .case-header{padding:24px 0}
 }
+
+/* Competition results belong to the projects listed in each row. */
+.sleep .honors{margin:42px 0 0;border-top:1px solid var(--line);padding:26px 0 0;scroll-margin-top:12px}
+.sleep .honors h2{font-size:clamp(25px,3vw,36px);font-weight:700;line-height:1.18;letter-spacing:-.04em;margin:0 0 19px}
+.sleep .honors ul{list-style:none;padding:0;margin:0}
+.sleep .honors li{display:grid;grid-template-columns:18% 21% 1fr;align-items:baseline;gap:8px;padding:17px 0;border-top:1px solid var(--line);line-height:1.45}
+.sleep .honors strong{color:#183858;font-size:19px;letter-spacing:-.025em}
+.sleep .honors .project{font-weight:600;font-size:15px}
+.sleep .honors .event{color:#3d4d64;font-size:16px}
+.sleep .honors small{display:block;color:#536276;font-size:14px;margin-top:3px}
+.sleep .honors a{color:inherit;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#9aabbf}
+.sleep .honors a:hover{color:var(--blue)}
+@media(max-width:700px){
+  .sleep .honors{margin-top:27px;padding-top:21px}
+  .sleep .honors li{grid-template-columns:1fr auto;gap:5px 12px}
+  .sleep .honors .event{grid-column:1/-1;font-size:15px}
+  .sleep .honors strong{font-size:18px}
+  .sleep .honors .project{font-size:14px}
+}

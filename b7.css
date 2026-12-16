@@ -143,3 +143,5 @@
 @media(max-width:767px){.studio #home,html,body.studio{overflow-x:clip}.studio .camspace#viewer .tether{width:20%;right:-18.5%}.studio .jot7 small{font-size:10px}}
 @media(min-width:761px) and (max-width:1200px){.studio .camspace#viewer .tether{width:21%;right:-19.5%}}
 @media(min-width:1900px){.studio #focus7{width:min(88vw,1860px)}.studio #focus7 .words7{padding:7%}.studio #focus7 .words7 p{font-size:clamp(20px,1vw,25px)}.studio #focus7 .cite7,.studio #focus7 .lab7 p,.studio #focus7 .meter7{font-size:18px}.studio #focus7 .session7{max-width:600px}.studio #focus7 .lab7{align-items:center}.studio #focus7 small{font-size:16px}}
+.casecap7 .replayActions{display:flex;gap:9px 22px;align-items:baseline;flex-wrap:wrap;margin-top:auto}
+.replayActions .inline7 span{margin-left:5px}
