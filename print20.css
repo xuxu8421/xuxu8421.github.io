@@ -1,0 +1,30 @@
+/* Keep the border as a single line when the print is wide enough. */
+#paper14 .print19{container-type:inline-size}
+#paper14 .caption20{display:flex;align-items:baseline;flex-wrap:wrap;justify-content:space-between;column-gap:2.4cqw;row-gap:.08em;padding:2.05cqw 1.14cqw .4cqw}
+#paper14 .print19 .caption20 .place19{font:470 clamp(17px,5.08cqw,47px)/1.04 NoteHand,cursive;letter-spacing:-.014em;display:block;margin:0}
+#paper14 .caption20 .date20{display:block;margin-left:auto;color:#746653;font:420 clamp(15px,4.03cqw,37px)/1.05 NoteHand,cursive;letter-spacing:-.01em;text-align:right;white-space:nowrap}
+#paper14 .vertical19 .caption20{padding-block:2.35cqw .6cqw}
+#paper14 .vertical19 .caption20 .place19{font-size:clamp(16px,6.75cqw,40px)}
+#paper14 .vertical19 .caption20 .date20{font-size:clamp(15px,5.65cqw,32px)}
+@container (max-width:245px){
+ #paper14 .vertical19 .caption20 .place19{font-size:clamp(14.5px,7.8cqw,17px)}
+ #paper14 .vertical19 .caption20 .date20{font-size:clamp(14px,7.25cqw,16px)}
+}
+#openPaper .tomato20{display:block;pointer-events:none;position:absolute;top:16%;right:3.1%;width:36.8%;z-index:2;filter:drop-shadow(0 .43cqw .22cqw #2723174d) drop-shadow(-.85cqw 1.85cqw 1.6cqw #1315084d)}
+#openPaper .tomato20 img{display:block;position:static;width:100%;height:auto;transform:none;object-fit:contain}
+#openPaper .big7{line-height:.94;top:18.8%}
+#openPaper .keys7{bottom:-5%}
+#about .point13 p.lead13{max-width:42ch;font:415 italic clamp(24px,3.45cqw,46px)/1.18 var(--book);letter-spacing:-.028em;color:#534833}
+#about .point13 p:not(.lead13){max-width:61ch;line-height:1.52;text-wrap:pretty}
+#about .point13 h3{margin-bottom:.26em}
+#about .point13 p+p{margin-top:.88em}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ #openPaper .tomato20{transition:translate .43s cubic-bezier(.22,.77,.23,1)}
+ #openPaper:hover .tomato20{translate:0 -3%}
+ #openPaper:hover .tomato20 img{transform:none}
+}
+@media(max-width:620px){
+ #about .point13 p.lead13{font-size:clamp(21px,6.3vw,29px);max-width:23ch}
+ #about .point13 p:not(.lead13){line-height:1.48}
+}
+

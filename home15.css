@@ -1,0 +1,82 @@
+/* B15. The intro and camera only. */
+.studio .intro .bio>p{font-weight:430;color:#343834;max-width:27.6em;letter-spacing:-.015em;line-height:1.49;text-wrap:pretty}
+.studio .intro .bio>p b{font-weight:680;color:#1c201e}
+.studio .intro .bio .contact{display:flex;flex-wrap:wrap;align-items:center;column-gap:clamp(14px,4.2cqw,24px);row-gap:4px;font-size:clamp(13px,3.45cqw,15px);letter-spacing:-.018em}
+.studio .intro .contact a{display:inline-flex;align-items:center;gap:.25em;line-height:1.36;padding-block:5px;position:relative;text-decoration:none;font-weight:535;color:#3b403c}
+.studio .intro .contact a:after{content:'';position:absolute;bottom:2px;left:0;width:100%;height:1px;background:currentColor;opacity:.35;transition:opacity .2s}
+.studio .intro .contact a:hover:after,.studio .intro .contact a:focus-visible:after{opacity:1}
+.studio .intro .contact a:hover{color:#a33a16}
+.studio .intro :is(button,a,input):focus-visible{outline:2px solid #bd4317;outline-offset:3px}
+#viewer button:focus-visible{outline-color:#f9bc94;outline-offset:2px}
+#viewer .infoBottom #reading{font-size:2.16cqw;letter-spacing:.075em}
+#viewer #still .word7{color:#fffdf3;font-weight:520;text-shadow:0 .3cqw .9cqw #31150e80}
+#viewer #still{transition:filter .5s}
+#viewer[data-word="Blue"] #still,#viewer[data-word="Water"] #still{filter:hue-rotate(181deg) saturate(.54) brightness(.93)}
+#viewer[data-word="Red"] #still,#viewer[data-word="Crowds"] #still{filter:hue-rotate(-23deg) saturate(.96)}
+#viewer[data-word="Night"] #still,#viewer[data-word="Alone"] #still{filter:hue-rotate(-52deg) saturate(.55) brightness(.85)}
+#viewer[data-word="Quiet"] #still,#viewer[data-word="Wilderness"] #still{filter:hue-rotate(129deg) saturate(.30) brightness(.92)}
+#viewer[data-word="Launch"] #still,#viewer[data-word="Travel"] #still{filter:hue-rotate(9deg) saturate(.8)}
+#viewer .target{transform-origin:0 0}
+#viewer #launch:active .target{scale:.94 .88}
+#viewer #launch:active #still{filter:brightness(.82);transition-duration:80ms}
+.studio .intro .hardwarebox .bank8 button{font-weight:525;color:#41443f}
+.studio .intro .hardwarebox .bank8 button[aria-current=true],.studio .intro .hardwarebox .bank8 button:focus-visible{color:#9c3715}
+.studio .intro .hardwarebox .bank8 button:before{height:2.3px;border-radius:92% 30% 84% 36%;inset:80% 8% auto;transform-origin:50% 50%}
+.studio .intro .hardwarebox #cycle{opacity:.95;color:#53564f}
+.studio .intro .hardwarebox #search8{scroll-margin-bottom:84px}
+#search8 input::placeholder{color:#676b65;font-size:14px}
+@media(min-width:761px) and (max-width:1000px){
+ .studio .intro .bio .contact{column-gap:12px;font-size:12.5px}
+ .studio .intro .bio>p{font-size:15px}
+}
+@media(max-width:760px){
+ .studio .intro .bio>p{line-height:1.43}
+ .studio .intro .bio .contact{margin-top:11px}
+ .studio .intro .contact a{padding-block:6px}
+ .studio .intro .hardwarebox{margin-top:clamp(22px,3.55svh,38px)}
+ .studio .intro .hardwarebox .bank8 button{min-height:37px}
+ #search8 input{font-size:16px}
+}
+@media(max-width:760px) and (max-height:740px){
+ .studio .intro .hardwarebox .bank8 button{min-height:32px}
+ .studio .intro .bio>p{font-size:14.5px;line-height:1.38}
+ .studio .intro .hardwarebox{margin-top:18px}
+ .studio .intro .bio .contact{margin-top:7px}
+}
+@media(max-width:365px){
+ .studio .intro .bio .contact{column-gap:12px;font-size:12.5px}
+}
+@media(prefers-reduced-motion:reduce){#viewer #still{transition:none}}
+
+/* Leave space for the fixed navigation and keep the words readable. */
+@media(min-width:761px) and (max-width:875px){
+ .studio .intro .hardwarebox .bank8{display:block}
+ .studio .intro .hardwarebox .bank8>div{display:flex}
+ .studio .intro .hardwarebox .bank8 button{font-size:12px;padding-inline:1.48cqw}
+}
+@media(max-width:760px) and (max-height:810px) and (orientation:portrait){
+ .studio .intro .hardwarebox{width:min(86%,36svh,360px);margin-inline:auto;margin-top:clamp(16px,2.9svh,23px)}
+ .studio .intro .hardwarebox .keywords8{width:min(88vw,412px);margin-top:clamp(11px,2svh,16px);margin-left:50%;transform:translateX(-50%)}
+ .studio .intro .hardwarebox .bank8 button{min-height:32px;padding-block:1.15cqw}
+ .studio .intro .bio>p{line-height:1.38;font-size:clamp(14.5px,1.98svh,16px)}
+ .studio .intro .bio .contact{margin-top:8px}
+ .studio .intro .bio .hello{min-height:min(36cqw,19svh)}
+}
+@media(max-width:760px) and (max-height:650px) and (orientation:portrait){
+ .studio .intro .bio>p{font-size:14px}
+ .studio .intro .hardwarebox{width:min(74%,31svh);margin-top:14px}
+ .studio .intro .bio .contact{margin-top:4px}
+ .studio .intro .hardwarebox .keywords8{margin-top:10px;width:min(89vw,385px)}
+ .studio .intro .hardwarebox .bank8 button{min-height:30px}
+ .studio .intro .bio .hello{min-height:min(33cqw,16svh)}
+ .studio .intro .bio .hello+p{margin-top:10px}
+}
+@media(max-width:365px) and (max-height:600px){
+ .studio .intro .bio>p{font-size:13.75px}
+ .studio .intro .bio .contact{margin-top:3px}
+ .studio .intro .hardwarebox{margin-top:11px}
+ .studio .intro .hardwarebox .bank8 button{min-height:29px}
+ .studio .intro .hardwarebox .bank8{display:block}
+ .studio .intro .hardwarebox .bank8>div{display:flex}
+ .studio .intro .hardwarebox .bank8 button{padding-inline:1.36cqw;font-size:12px}
+}

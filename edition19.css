@@ -1,0 +1,93 @@
+/* Work: two poster covers, with the actual device from the published study. */
+#openPaper{isolation:isolate;background:radial-gradient(100% 92% at 76% 110%,#9db885,#426046 50%,#172c27 100%);color:#fbf6e5}
+#openPaper .desk19{position:absolute;z-index:2;display:block;pointer-events:none;top:14%;right:2.6%;width:37%;rotate:-6deg;filter:drop-shadow(0 1.5cqw .95cqw #17261766) drop-shadow(-.3cqw .24cqw .1cqw #2a251c55)}
+#openPaper .desk19 img{display:block;width:100%;height:auto;clip-path:url(#cut19)}
+#openPaper .keys7{left:26%;bottom:-6%}
+#openPaper .big7{top:21%;font-size:15cqw}
+#openPaper .big7 i{margin-left:6.35cqw}
+#openPaper .onPaper7,#openReplay .onPaper7{font-family:DM,system-ui,sans-serif;letter-spacing:0}
+#openPaper .go7{z-index:4}
+@media(hover:hover) and (prefers-reduced-motion:no-preference){
+ #openPaper .desk19{transition:translate .52s cubic-bezier(.22,.75,.28,1),rotate .54s cubic-bezier(.22,.75,.28,1)}
+ #openPaper:hover .desk19{translate:-1% -3%;rotate:-2deg}
+ #openPaper:hover .desk19 img{transform:none}
+}
+#paper14{--paper:#fffef8;--ink:#292c26;--left: min(51vw,1160px);--right:clamp(330px,33vw,650px);--pad:clamp(14px,1.48vw,35px)}
+#paper14::backdrop{background:rgba(22,23,20,.90);backdrop-filter:blur(15px) saturate(.3);-webkit-backdrop-filter:blur(15px) saturate(.3)}
+#paper14 .table14{display:flex;flex-direction:column;align-items:center;justify-content:flex-start;overflow:auto;overscroll-behavior:contain;pointer-events:auto;padding:max(62px,6.5dvh) 0 max(16px,3dvh);gap:clamp(17px,3.8dvh,55px)}
+#paper14 #stage14{
+ width:auto;aspect-ratio:auto;position:relative;perspective:none;isolation:isolate;
+ margin:auto 0 0;display:flex;flex:none;justify-content:center;align-items:center;
+ color:var(--ink);touch-action:pan-y pinch-zoom
+}
+#paper14 .frame19{position:relative;flex:none;width:min(var(--left),calc(66dvh * var(--ratio19)),var(--limit19));z-index:2}
+#paper14 .vertical19 .frame19{width:min(36vw,calc(67dvh * var(--ratio19)),690px)}
+#paper14 .solo19 .frame19{width:min(82vw,calc(66dvh * var(--ratio19)),var(--limit19))}
+#paper14 .print19{
+ position:relative;display:block;text-align:left;width:100%;padding:2.67%;
+ background:var(--paper);color:#33352d;rotate:var(--tilt19);cursor:zoom-in;
+ box-shadow:0 1px 1px #16131033,0 5px 11px #100c081f,0 25px 49px #100c0829
+}
+#paper14 .mount19{display:block;position:relative;width:100%;aspect-ratio:var(--ratio19);overflow:hidden;background:#ebebe3}
+#paper14 .print19 img{object-fit:contain}
+#paper14 .place19{display:block;margin:.48em .15em .03em;font:470 clamp(22px,2.22vw,48px)/1.05 NoteHand,cursive;letter-spacing:-.012em}
+#paper14 .vertical19 .place19{font-size:clamp(21px,2.1vw,44px);margin:.41em .18em .09em}
+#paper14 .page19{
+ box-sizing:border-box;position:relative;flex:none;rotate:1.06deg;isolation:isolate;margin-left:clamp(-63px,-3.3vw,-21px);
+ width:calc(var(--right) + 4vw);padding:clamp(26px,2.8vw,68px) clamp(24px,2.65vw,60px) clamp(29px,3.1vw,71px) calc(3.4vw + var(--pad)*1.58);
+ background:linear-gradient(94deg,#e4ddca 0,#faf6ea 20%,#faf7ed 64%,#f8f4e8);
+ box-shadow:1px 3px 5px #110f0b23,0 26px 52px #110f0b2e;
+ color:#2b2b25;text-align:left;
+}
+#paper14 .page19 .word19{margin:0 0 .65em;font:420 italic clamp(27px,2.55vw,54px)/1.12 var(--book);letter-spacing:-.038em;color:#843c21}
+#paper14 .page19 p{margin:0;font:415 clamp(17px,min(1.54vw,2.45dvh),29px)/1.38 var(--book);letter-spacing:-.006em;text-wrap:pretty}
+#paper14 .page19 p+p{margin-top:.69em}
+#paper14 .vertical19 .page19{width:calc(var(--right) + 6vw)}
+#paper14 .tools14{position:relative;top:auto;gap:clamp(19px,2.1vw,45px);flex:none;margin:0 0 auto}
+#paper14 .tools14 button{font-size:clamp(15px,1.28vw,22px);font-weight:480}
+#paper14 .chip14[aria-current]{outline:1px solid #fff9e5;outline-offset:6px}
+#paper14 #exit14{color:#fff;opacity:1;background:#1d201b66;border-radius:50%;width:42px;height:42px}
+#paper14 #large14 img{object-fit:contain}
+#paper14 #sheet14{padding-top:max(75px,9dvh)}
+#paper14 #sheet14>div{margin-block:auto}
+#paper14 #sheet14 #back14{margin:20px auto auto}
+#paper14 #sheet14 .chip14 .name14{font-size:6.5cqw}
+@media(max-height:550px) and (min-width:661px){
+ #paper14{--left:43vw;--right:40vw}
+ #paper14 .table14{padding:48px 0 12px;gap:6px}
+ #paper14 .page19{padding:16px 14px 17px calc(4vw + 14px)}
+ #paper14 .page19 .word19{font-size:22px;margin-bottom:7px}
+ #paper14 .page19 p{font-size:15.5px;line-height:1.23}
+ #paper14 .tools14 button{height:34px}
+}
+@media(max-width:820px) and (orientation:portrait),(max-width:660px){
+ #paper14 .table14{gap:19px;padding:max(60px,6.8dvh) 0 max(22px,env(safe-area-inset-bottom))}
+ #paper14 #stage14{width:100%;flex-direction:column}
+ #paper14 .frame19,#paper14 .solo19 .frame19{width:min(88vw,60dvh,520px)}
+ #paper14 .vertical19 .frame19{width:min(67vw,30dvh,375px)}
+ #paper14 .vertical19 .place19,#paper14 .place19{font-size:clamp(18px,5.9vw,28px);margin:.37em .27em .06em}
+ #paper14 .vertical19 .place19{font-size:clamp(17px,5.4vw,27px)}
+ #paper14 .page19,#paper14 .vertical19 .page19{margin:-17px 0 0;width:min(85vw,505px);padding:38px clamp(19px,5.6vw,39px) 24px;background:linear-gradient(180deg,#e6dece 0,#faf6ea 15%,#faf7ed 100%);rotate:.47deg}
+ #paper14 .page19 .word19{font-size:clamp(24px,6.7vw,34px);margin-bottom:.4em}
+ #paper14 .page19 p{font-size:clamp(17px,4.45vw,22px);line-height:1.32}
+ #paper14 .page19 p+p{margin-top:.55em}
+ #paper14 .tools14{gap:24px}
+ #paper14 .tools14 button{height:42px}
+ #paper14 #exit14{right:10px;top:9px}
+}
+@media(prefers-reduced-motion:reduce){#paper14 .table14{scroll-behavior:auto}}
+
+#openPaper .big7{line-height:.92;top:19.4%}
+#about .point13 p.lead13{max-width:38ch;line-height:1.26;text-wrap:balance}
+#about .point13 p:not(.lead13){max-width:60ch;text-wrap:pretty}
+@media(max-width:820px) and (orientation:portrait),(max-width:660px){
+ #paper14 .vertical19 .frame19{width:min(64vw,26dvh,365px)}
+ #paper14 .table14{padding:55px 0 max(13px,env(safe-area-inset-bottom));gap:12px}
+ #paper14 .tools14{position:sticky;bottom:0;z-index:4}
+ #paper14 .tools14 button{height:41px}
+ #paper14 .tools14{background:#22231fec;border-radius:32px;gap:18px;padding:0 8px}
+}
+@media(max-width:370px) and (max-height:710px){
+ #paper14 .page19 p{font-size:16px;line-height:1.32}
+ #paper14 .page19{padding-bottom:20px}
+}

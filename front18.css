@@ -1,0 +1,15 @@
+
+#paper14 .front14 .intro18{
+ position:absolute;left:5.25cqw;right:5.25cqw;bottom:0;height:var(--storySpace18);
+ display:flex;align-items:center;
+ text-align:left;text-wrap:pretty;letter-spacing:-.022em;
+ font:405 italic min(3.94cqw,38px)/1.16 var(--book);
+ color:#272620;
+}
+#paper14 .tall14 .front14 .intro18{font-size:5.37cqw;line-height:1.14}
+#paper14 .note17.long18 .prose17{font-size:min(4.1cqw,33px);line-height:1.24}
+@media(max-width:600px){
+ #paper14 .front14 .intro18{font-size:4.46cqw}
+ #paper14 .note17.long18{inset:4% 7%}
+ #paper14 .note17.long18 .prose17{font-size:4.59cqw;line-height:1.17}
+}

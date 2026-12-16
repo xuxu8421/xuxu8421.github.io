@@ -1,0 +1,261 @@
+/* The picture extends out of the camera. Only the selected series is visible. */
+#light8{
+ --white:#faf9f4;--ink:#090b0d;--glow:#ef774d;
+ --edge:clamp(28px,4.2vw,130px);--height9:clamp(65px,10dvh,144px);
+ width:100%;height:100dvh;max-height:100dvh;max-width:none;inset:0;margin:0;background:transparent;
+ border-radius:0;box-shadow:none;overflow:hidden;color:var(--white);animation:none;
+ font-family:DM,system-ui,sans-serif;letter-spacing:-.01em;text-align:left
+}
+#light8::backdrop{background:rgba(9,11,13,.18);backdrop-filter:none}
+#light8[open]::backdrop{animation:expose9 .58s ease both}
+@keyframes expose9{from{background:transparent}to{background:rgba(9,11,13,.86)}}
+#light8 button{color:inherit;box-shadow:none;border:0;background:transparent;border-radius:0}
+#light8 button:focus-visible{outline:2px solid var(--white);outline-offset:4px}
+#light8 svg{display:block;stroke:currentColor;fill:none;stroke-width:1.45;stroke-linejoin:round;stroke-linecap:round}
+.projector9{
+ --stock:#151617;--tile:clamp(42px,min(4vw,7.9vh),76px);
+ position:relative;isolation:isolate;width:100%;height:100%;overflow:hidden;
+ background-color:var(--stock);transition:background-color .6s ease;user-select:none;-webkit-user-select:none
+}
+.mast9{
+ position:absolute;z-index:3;inset:max(12px,calc((var(--height9) - 42px)/2)) var(--edge) auto;
+ display:flex;align-items:center;justify-content:space-between;pointer-events:none
+}
+.sign9,.tools9,#light8 .tools9 button{display:flex;align-items:center;gap:14px;min-height:42px}
+.sign9{font-weight:560;font-size:clamp(16px,1.22vw,25px);letter-spacing:-.04em;gap:.68em}
+#light8 .sign9 svg{width:2em;height:1.666em;stroke:none}
+.tools9{pointer-events:auto;gap:clamp(9px,1.7vw,38px);font-size:clamp(14px,1.08vw,21px);font-weight:490}
+#light8 #close8{gap:10px;line-height:1.2}
+#light8 .tools9 svg,#light8 #restore9 svg{width:clamp(20px,1.6vw,32px);height:auto;transition:transform .32s ease}
+#light8 #view9{justify-content:center;width:44px}
+#light8 #view9 svg{width:clamp(18px,1.32vw,26px)}
+#light8 #close8:hover svg{transform:rotate(90deg)}
+#light8 #view9:hover svg{transform:scale(1.16)}
+#light8 #restore9{display:none}
+.mount9,.frames9,.shot9,.print9{position:absolute;inset:0;height:100%;width:100%;overflow:hidden}
+.mount9{isolation:isolate}
+.frames9{display:flex;z-index:1;touch-action:pan-y pinch-zoom}
+.shot9{display:block;position:relative;flex:1;cursor:zoom-in;-webkit-tap-highlight-color:transparent}
+#light8 .shot9:focus-visible{outline-offset:-5px}
+.print9{container-type:size;display:block;pointer-events:none}
+.print9 img{display:block;position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:var(--center) 50%;max-width:none;max-height:none}
+/* Three Story exports hold the original landscape frame between blurred margins. */
+.social9 img{top:50%;left:var(--center);transform:translate(calc(-1 * var(--center)),-50%);width:max(100cqw,155cqh);height:auto;object-fit:initial}
+.mount9:after{content:"";position:absolute;inset:0;z-index:2;pointer-events:none;
+ background:linear-gradient(to bottom,rgba(5,9,12,.48),rgba(5,9,12,0) 21%),
+ linear-gradient(to top,rgba(3,6,10,.83),rgba(4,9,12,.43) 16%,rgba(5,8,12,0) 42%)}
+.shot9 small{display:block;position:absolute;bottom:clamp(13px,2.6vh,42px);left:7%;color:white;
+ font:450 clamp(12px,1.02vw,20px)/1 var(--mono);letter-spacing:.035em;text-shadow:0 1px 8px #000;z-index:2}
+.base9{position:absolute;z-index:2;inset:auto var(--edge) clamp(28px,6dvh,110px);
+ display:flex;align-items:end;justify-content:space-between;gap:3vw;pointer-events:none}
+.caption9{min-width:0;white-space:normal;flex:1}
+#theme9{
+ display:block;position:static;max-width:100%;margin:0 0 .04em -.02em;padding:0;color:var(--white);
+ font:355 clamp(56px,min(8.25vw,13.4dvh),240px)/.98 var(--book);
+ letter-spacing:-.05em;word-spacing:.04em;overflow-wrap:anywhere;text-wrap:balance
+}
+#theme9 em{font-weight:345;font-style:italic;letter-spacing:-.042em}
+#theme9.long9{font-size:clamp(38px,min(5vw,8dvh),115px)}
+.note9{display:flex;align-items:baseline;gap:0;max-width:min(100%,65ch);font:410 clamp(15px,min(1.27vw,2.16dvh),26px)/1.42 DM,system-ui;
+ letter-spacing:-.014em;text-wrap:pretty}
+#place9{font-weight:600;flex:none}
+#place9:not(:last-child):after{content:"";display:inline-block;width:1.74em;height:1px;background:currentColor;opacity:.62;vertical-align:.3em;margin:0 .83em}
+#memo9{opacity:.9}
+#lens9{display:block;opacity:.74;margin-top:1.2em;font:clamp(11px,.86vw,18px)/1.2 var(--mono);white-space:pre;letter-spacing:.03em}
+#lens9:empty{display:none}
+.index9,.strip9{display:flex;align-items:center;gap:clamp(11px,1.25vw,26px)}
+.index9{flex:none;pointer-events:auto}
+.strip9{gap:clamp(4px,.46vw,9px)}
+#light8 .strip9 button{position:relative;width:var(--tile);height:calc(.79 * var(--tile));min-height:32px;transition:transform .35s ease}
+#light8 .strip9 .print9{outline:1px solid #ffffff4f;outline-offset:-1px;opacity:.56;filter:saturate(.74);transition:opacity .35s,filter .35s}
+#light8 .strip9 button[aria-current=true] .print9,#light8 .strip9 button:hover .print9{opacity:1;filter:none}
+#light8 .strip9 button[aria-current=true] .print9{outline:1.5px solid #fff;outline-offset:2px}
+#light8 .strip9 button:hover{transform:translateY(-4px)}
+#light8 .index9>button{min-width:40px;min-height:44px;display:grid;place-items:center}
+#light8 .index9>button svg{width:clamp(26px,2.5vw,55px);height:auto;transition:transform .28s}
+#light8 #prev9:hover svg{transform:translateX(-4px)}
+#light8 #next9:hover svg{transform:translateX(4px)}
+.projector9.multi9{--tile:clamp(32px,min(3.24vw,6.5vh),65px)}
+/* Four-to-one panoramas retain the two edges. */
+.projector9[data-kind=wide] .mount9{height:min(25vw,63dvh);top:45%;transform:translateY(-50%)}
+.projector9[data-kind=wide] .mount9:after{display:none}
+.projector9[data-kind=wide] .base9{inset:auto var(--edge) 0;height:calc(55% - min(12.5vw,31.5dvh));align-items:center}
+.projector9[data-kind=wide] .caption9{display:flex;align-items:center;gap:clamp(24px,4vw,100px)}
+.projector9[data-kind=wide] #theme9{font-size:clamp(48px,min(7.3vw,11dvh),160px);flex:none;margin-bottom:-.13em}
+.projector9[data-kind=wide] .note9,.projector9.multi9 .note9{display:block}
+.projector9[data-kind=wide] #place9,.projector9.multi9 #place9{display:block;margin-bottom:.18em}
+.projector9[data-kind=wide] #place9:after,.projector9.multi9 #place9:after{display:none}
+.projector9[data-kind=wide] #theme9.long9{font-size:clamp(24px,min(4vw,6dvh),75px);max-width:40%;overflow-wrap:anywhere}
+/* Three exposure times are part of the Wenchang sequence. */
+.projector9[data-kind=triptych] .mount9{height:76%;inset:0 0 auto}
+.projector9[data-kind=triptych] .frames9{gap:clamp(2px,.28vw,8px)}
+.projector9[data-kind=triptych] .shot9{isolation:isolate}
+.projector9[data-kind=triptych] .print9 img{object-position:var(--center) 63%}
+.projector9[data-kind=triptych] .mount9:after{background:linear-gradient(to bottom,#05090c77,transparent 22%),linear-gradient(to top,#0809094f,transparent 13%)}
+.projector9[data-kind=triptych] .base9{height:24%;bottom:0;align-items:center}
+.projector9[data-kind=triptych] .caption9{display:grid;grid-template-columns:45% 52%;gap:3%;align-items:center}
+.projector9[data-kind=triptych] #theme9{font-size:clamp(52px,min(8.6vw,13dvh),220px);margin-bottom:-.1em}
+.projector9[data-kind=triptych] .note9{display:block;font-size:clamp(14px,min(1.22vw,2.03dvh),26px);max-width:63ch}
+.projector9[data-kind=triptych] #place9{display:block;margin-bottom:.4em}
+.projector9[data-kind=triptych] #place9:after{display:none}
+
+/* An ultrawide display leaves space for the caption on the facing page. */
+@media (min-aspect-ratio: 2/1) and (min-width:1000px){
+ .projector9:is([data-kind=single],[data-kind=triptych],[data-kind=portrait]){--edge:3.2vw;--photo:min(155dvh,69vw)}
+ .projector9[data-kind=triptych]{--photo:min(191dvh,72vw)}
+ .projector9:is([data-kind=single],[data-kind=triptych],[data-kind=portrait]) .mount9{width:var(--photo);height:100%}
+ .projector9:is([data-kind=single],[data-kind=portrait]) .mount9:after{background:linear-gradient(155deg,#0006,transparent 27%)}
+ .projector9:is([data-kind=single],[data-kind=triptych],[data-kind=portrait]) .base9{
+  inset:var(--height9) var(--edge) 0 calc(var(--photo) + 4vw);height:auto;display:flex;align-items:stretch;flex-direction:column;justify-content:center;gap:4dvh
+ }
+ .projector9:is([data-kind=single],[data-kind=triptych],[data-kind=portrait]) .caption9{display:block;flex:none}
+ .projector9:is([data-kind=single],[data-kind=triptych],[data-kind=portrait]) #theme9{font-size:min(6.25vw,15dvh);margin-bottom:.33em;max-width:100%;line-height:.94}
+ .projector9:is([data-kind=single],[data-kind=triptych],[data-kind=portrait]) .note9{display:block;font-size:clamp(16px,min(1.1vw,2.3dvh),31px);max-width:32ch}
+ .projector9 #place9{display:block;margin-bottom:.55em}
+ .projector9 #place9:after{display:none}
+ .projector9:not([data-kind=wide]) .index9{justify-content:space-between;gap:1vw;align-self:flex-start;--tile:min(4.7vw,8.5dvh)}
+ .projector9:not([data-kind=wide]).multi9 .index9{--tile:min(2.12vw,6.2dvh);gap:.4vw}
+ .projector9:not([data-kind=wide]).multi9 .index9>button{min-width:32px}
+ .projector9:not([data-kind=wide]).multi9 .strip9{gap:.33vw}
+}
+@media (min-aspect-ratio: 5/2){
+ .projector9[data-kind=wide] .mount9{height:min(25vw,72dvh);top:45%}
+ .projector9[data-kind=wide] .base9{height:calc(55% - min(12.5vw,36dvh))}
+}
+@media (min-aspect-ratio: 1/1) and (max-aspect-ratio: 5/4){
+ .projector9[data-kind=triptych] .mount9{height:70%}
+ .projector9[data-kind=triptych] .base9{height:30%}
+ .projector9[data-kind=wide] .caption9{display:block}
+ .projector9[data-kind=wide] #theme9{margin-bottom:.1em}
+ .note9{display:block}
+ #place9{display:block;margin-bottom:.25em}
+ #place9:after{display:none!important}
+}
+@media(max-width:989px){
+ .projector9[data-kind=wide] .caption9{display:block}
+ .projector9[data-kind=wide] #theme9{margin-bottom:.08em;font-size:min(7.9vw,10dvh)}
+ .projector9{--tile:clamp(34px,5.1vw,48px)}
+ .projector9.multi9{--tile:3.2vw}
+ .note9{display:block;font-size:14px}
+ #place9{display:block;margin-bottom:.22em}
+ #place9:after{display:none!important}
+ .projector9[data-kind=triptych] .mount9{height:68%}
+ .projector9[data-kind=triptych] .base9{height:32%}
+ .projector9[data-kind=triptych] #theme9{font-size:min(8.2vw,12dvh)}
+}
+@media(max-aspect-ratio: 1/1){
+ #light8{--edge:6vw;--height9:clamp(64px,9dvh,115px)}
+ .projector9{--tile:clamp(43px,11vw,70px);--foot:clamp(84px,12.5dvh,155px)}
+ .projector9.multi9{--tile:min(9vw,56px)}
+ .mast9{top:max(env(safe-area-inset-top,0px),calc((var(--height9) - 42px)/2))}
+ .sign9{font-size:15px}
+ .tools9{font-size:14px;gap:8px}
+ .base9,.projector9[data-kind=wide] .base9{inset:auto var(--edge) 0;height:auto;display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .caption9,.projector9[data-kind=wide] .caption9{display:block}
+ #theme9,.projector9[data-kind=wide] #theme9{font-size:clamp(46px,min(14vw,9.5dvh),94px);margin:0 0 .17em -.02em}
+ #theme9.long9,.projector9[data-kind=wide] #theme9.long9{max-width:100%;font-size:min(8vw,6dvh)}
+ .note9{font-size:clamp(14px,3.9vw,19px);display:block;max-width:42ch;line-height:1.36}
+ #place9{display:block;margin-bottom:3px}
+ #place9:after{display:none!important}
+ #lens9{font-size:clamp(11px,2.95vw,14px);margin-top:.78em}
+ .index9{height:var(--foot);padding-bottom:env(safe-area-inset-bottom);justify-content:space-between;gap:5px}
+ .strip9{gap:min(1.8vw,9px)}
+ .multi9 .strip9{gap:1.45vw}
+ #light8 .index9>button{min-width:32px}
+ #light8 .index9>button svg{width:26px}
+ #light8 .strip9 button{height:calc(var(--tile)*.84);min-height:28px}
+ .projector9:has(.index9[hidden]) .base9{padding-bottom:6dvh}
+ .projector9[data-kind=single] .mount9{height:64%;mask-image:linear-gradient(#000 72%,transparent)}
+ .projector9[data-kind=portrait] .mount9{height:67%;mask-image:linear-gradient(#000 75%,transparent)}
+ .projector9:is([data-kind=single],[data-kind=portrait]) .mount9:after{background:linear-gradient(to bottom,#090a0d80,transparent 26%),linear-gradient(to top,#070a0ca8,transparent 32%)}
+ .projector9[data-kind=wide] .mount9{height:auto;top:var(--height9);bottom:calc(var(--foot) + clamp(130px,21dvh,210px));transform:none}
+ .projector9[data-kind=wide] .print9 img{object-fit:cover}
+ .projector9[data-kind=wide] .caption9{padding-bottom:0}
+ .projector9[data-kind=wide]:has(.index9[hidden]) .mount9{bottom:calc(clamp(130px,21dvh,210px) + 6dvh)}
+}
+@media(max-width:370px) and (max-aspect-ratio:1/1){
+ #light8{--edge:5vw}
+ .projector9{--foot:73px}
+ .projector9 .sign9 span{display:none}
+ .projector9.multi9{--tile:8.3vw}
+ .projector9[data-kind=wide] .mount9{bottom:calc(var(--foot) + 144px)}
+ #theme9,.projector9[data-kind=wide] #theme9{font-size:min(13vw,8dvh)}
+ .note9{font-size:13px}
+}
+@media(max-height:535px) and (orientation:landscape){
+ #light8{--edge:3.2vw;--height9:54px}
+ .mast9{top:5px}
+ .projector9{--tile:5vw}
+ .projector9.multi9{--tile:3.2vw}
+ .base9{bottom:5dvh}
+ #theme9{font-size:13dvh}
+ .note9,.projector9[data-kind=triptych] .note9{font-size:12px}
+ #lens9{font-size:10px;margin-top:5px}
+ .projector9[data-kind=triptych] .mount9{height:66%}
+ .projector9[data-kind=triptych] .base9{height:34%}
+ .projector9[data-kind=triptych] #theme9{font-size:7.3vw}
+ .projector9[data-kind=wide] .mount9{height:min(25vw,55dvh);top:44%}
+ .projector9[data-kind=wide] .base9{height:calc(56% - min(12.5vw,27.5dvh))}
+ .projector9[data-kind=wide] #theme9{font-size:min(6vw,8dvh)}
+ #light8 .index9>button{min-width:26px}
+ #light8 .index9>button svg{width:22px}
+ #light8 .strip9 button{min-height:24px}
+ .projector9[data-kind=wide] .note9{display:inline}
+ .projector9[data-kind=wide] #place9{display:inline;margin-right:.5em}
+}
+/* Tap any frame to drop all typography and see its complete composition. */
+#light8 .projector9.clean9{background:var(--ink)}
+#light8 .clean9 .mount9{inset:0;width:100%;height:100%;transform:none;mask-image:none;display:grid;place-items:center}
+#light8 .clean9 .mount9:after,#light8 .clean9 .mast9,#light8 .clean9 .base9{display:none}
+#light8 .clean9 .frames9{position:relative;width:min(100%,calc(100dvh * var(--ratio)));height:min(100%,calc(100vw / var(--ratio)));cursor:zoom-out}
+#light8 .clean9 .shot9{cursor:zoom-out}
+#light8 .clean9 .print9:not(.social9) img{object-fit:contain;object-position:center}
+#light8 .clean9 #restore9{display:grid;place-items:center;position:absolute;right:20px;top:max(18px,env(safe-area-inset-top));width:44px;height:44px;
+ background:rgba(9,11,13,.5);border-radius:50%;cursor:pointer;opacity:.83}
+#light8 .clean9 #restore9:hover{opacity:1}
+@media(prefers-reduced-motion:reduce){
+ #light8 *,#light8[open]::backdrop{animation:none!important;transition:none!important}
+}
+
+html:has(#light8[open]){scrollbar-gutter:auto}
+@media(max-aspect-ratio:1/1){
+ .projector9[data-kind=single] .mount9{height:70%}
+ .projector9[data-kind=portrait] .mount9{height:68%}
+}
+
+/* A mobile panorama has a small, fully visible contact print underneath. */
+.map9{display:none}
+@media(max-aspect-ratio:1/1){
+ #light8 .multi9 .strip9{flex:1;gap:clamp(4px,1.41vw,9px);justify-content:center;min-width:0}
+ #light8 .multi9 .strip9 button{min-width:0;flex:0 1 var(--tile);height:clamp(32px,8.2vw,45px)}
+ #light8 .multi9 .index9{gap:clamp(5px,1.7vw,10px)}
+ .index9 .strip9{min-width:0}
+ .projector9[data-kind=wide]:not(.clean9) .frames9{height:calc(100% - 25vw - 3px)}
+ .projector9[data-kind=wide]:not(.clean9) .map9{
+   position:absolute;z-index:2;inset:auto 0 0;display:block;width:100%;aspect-ratio:4;overflow:hidden;
+   cursor:ew-resize;touch-action:none
+ }
+ .map9 img{width:100%;height:100%;display:block;pointer-events:none;object-fit:contain}
+ .map9 i{position:absolute;inset:0 auto 0 var(--left);width:var(--width);
+   border:1.75px solid white;box-shadow:0 0 0 100vw #05080b99;pointer-events:none}
+ .map9:focus-visible{outline:2px solid var(--glow);outline-offset:-2px}
+ .projector9[data-kind=wide] .mount9{bottom:calc(var(--foot) + clamp(150px,20.6dvh,226px))}
+}
+@media(min-aspect-ratio:2/1) and (min-width:1000px){
+ .projector9:not([data-kind=wide]) .index9{max-width:100%}
+ .projector9:not([data-kind=wide]) .strip9{min-width:0}
+ .projector9:not([data-kind=wide]) .strip9 button{min-width:0;flex-shrink:1}
+ .projector9:not([data-kind=wide]) .index9>button{min-width:26px}
+ .projector9:not([data-kind=wide]) .index9>button svg{width:clamp(22px,2.1vw,55px)}
+}
+#light8 .clean9 .mount9{cursor:zoom-out}
+@media (max-aspect-ratio:1/1) and (min-aspect-ratio:4/5){
+ .projector9[data-kind=wide]:not(.clean9) .map9{display:none}
+ .projector9[data-kind=wide]:not(.clean9) .frames9{height:100%}
+}
+@media (max-height:480px) and (orientation:landscape){
+ .projector9[data-kind=triptych] .caption9{grid-template-columns:32% 65%}
+ .projector9[data-kind=triptych] #theme9{font-size:6.4vw}
+ .projector9[data-kind=triptych] .note9{font-size:clamp(11px,1.7vw,14px)}
+}
+

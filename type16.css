@@ -1,0 +1,12 @@
+/* Keep the instrument readouts on the camera and the charts. Give captions a reading voice. */
+.studio :is(.casecap7 small,.words7 small,.lab7 small,.more7 span,.jot7 small,.aside6 small,.eyebrow6,.pages6 small,.bookbar span,.project,.noteHead,.extra small,.serial6,.onPaper7,.test10 small,.graph10 small,.reason10 small,.track10 small,.mini,.roomCode,.slug6 i,#parts8 button small,.ticket8,#focus7>header,.move7 output,.shot9 small,#lens9,.outline10 li::marker){
+ font-family:DM,system-ui,sans-serif!important;letter-spacing:-.008em!important;text-transform:none!important;font-weight:510
+}
+.studio :is(.casecap7 small,.words7 small,.lab7 small,.more7 span,.jot7 small,.aside6 small,.eyebrow6,.pages6 small,.bookbar span,.project,.noteHead,.extra small,.mini,#focus7>header){
+ font-size:clamp(13px,.96vw,16px);line-height:1.4
+}
+.studio .onPaper7{font-size:clamp(11px,2.95cqw,17px)}
+.studio #reading{font-family:DM,system-ui,sans-serif;font-weight:575;letter-spacing:0;text-transform:none}
+.studio .intro .contact a:first-child{font-weight:555}
+.studio .intro .bio .contact{column-gap:clamp(19px,4.9cqw,29px)}
+
