@@ -1,0 +1,66 @@
+/* One job target, next to the links a hiring team needs. */
+.studio .intro .bio .contact #resume{color:#9b3717;font-weight:640;white-space:nowrap;scroll-margin-block-start:35vh}
+#resume span{font-size:.92em}
+#playground .stampNo b{font:680 4.95cqw/1 DM,sans-serif;letter-spacing:-.005em;text-transform:none}
+#playground .pick p{text-wrap:balance}
+#demo .lab{font-size:16px;line-height:1.45}
+#demo .lab h3{font-size:clamp(23px,3vw,30px);font-weight:630;letter-spacing:-.04em;text-wrap:balance}
+#demo .lab h4{font-size:15px;letter-spacing:-.015em;font-weight:630;margin:0 0 12px}
+#demo .lab p{line-height:1.52;text-wrap:pretty;margin:0 0 18px}
+#demo .lab .soft{padding:9px 14px;border-radius:10px;min-height:42px;font-weight:540}
+#demo .lab .soft[aria-pressed=true]{background:#26302b;color:#fff;border-color:#26302b}
+#demo .split28{display:grid;grid-template-columns:1fr 1fr;gap:clamp(20px,4vw,48px);align-items:center}
+#demo .draft28{background:#f0efe8;padding:22px 24px;border-radius:15px}
+#demo .draft28 span,.extras28,.sources28{font-size:14px;color:#62675e}
+#demo .draft28 strong{display:block;font-size:22px;font-weight:630;line-height:1.23;letter-spacing:-.025em;margin:8px 0}
+#demo .draft28 p{margin:0;font-size:15px}
+#demo .text28,#demo .source28{font-size:14px;color:#8a381e;font-weight:550;text-decoration:underline;text-underline-offset:4px;text-decoration-color:#8a381e66}
+#demo .text28:hover,#demo .source28:hover{text-decoration-color:currentColor}
+#states+.source28{display:inline-block;margin-top:20px}
+.proposal28{border-top:1px solid var(--line);margin-top:24px}
+.proposal28 summary{cursor:pointer;font-size:16px;font-weight:590;padding-top:18px}
+#demo .proposal28 p{margin:14px 0 0;font-size:15px}
+#demo .chat28{display:grid;gap:9px;background:#efeee7;border-radius:13px;padding:17px 20px;margin:0 0 18px;list-style:none}
+#demo .chat28 li{display:grid;grid-template-columns:3em 1fr;gap:9px;text-align:left}
+#demo .chat28 b{font-weight:650;color:#526478}
+#demo .chat28 li:nth-child(even) b{color:#9b3717}
+#demo .lab .choice{font-size:16px}
+.extras28,.sources28{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 13px;margin-top:20px}
+#demo .split28.room28{gap:0;grid-template-columns:1.05fr 1fr;align-items:stretch}
+#demo .room28 .lab{padding:clamp(18px,2.5vw,32px)}
+.room28 #plan{background:#c3d4d5;display:grid;align-items:center}
+.room28 .roomStage{width:100%;height:auto}
+.room28 label{display:flex;justify-content:space-between;font-size:15px;font-weight:550;gap:10px;margin:23px 0 8px}
+.room28 .range{width:100%;margin:0 0 14px;accent-color:#386485}
+#demo .roomCode{font:630 20px/1.3 DM,sans-serif;letter-spacing:-.02em;margin:0 0 5px}
+#demo .room28 small{display:block}
+#demo .research28{margin-top:24px;grid-template-columns:1fr 1.05fr}
+#bars{display:grid;gap:6px;font-variant-numeric:tabular-nums;font-size:14px}
+#bars div{display:grid;grid-template-columns:2em 1fr 3em;align-items:center;gap:12px}
+#bars i{height:11px;border-radius:0 3px 3px 0;background:#327668}
+#bars b{font-weight:550;text-align:right}
+#demo .sources28{justify-content:space-between}
+#demo #investigate p{margin:20px 0 12px}
+@media(max-width:680px){
+ #demo .split28,#demo .split28.room28,#demo .research28{grid-template-columns:1fr}
+ #demo .lab{font-size:15px}
+ #demo .lab .choice{font-size:15px}
+ #demo .lab .soft{font-size:13px;padding:9px 11px}
+ #demo .draft28{padding:17px}
+ #demo .chat28{padding:14px;gap:7px}
+ #demo .chat28 li{grid-template-columns:2.4em 1fr}
+ #demo .roomStage{max-height:26dvh}
+ #states+.source28{margin-top:14px}
+ .studio .intro .bio .contact{column-gap:clamp(10px,3.8vw,18px)}
+}
+#demo.wide28[open]{display:flex;flex-direction:column;width:min(96vw,2040px);height:93dvh;border-radius:13px}
+.wide28 .dhead{padding-block:10px}
+.wide28 #content{flex:1;min-height:0}
+.wide28 iframe{width:100%;height:100%;border:0;display:block}
+.wide28 #dfoot button:first-child{margin-right:0}
+.wide28 #dfoot span{flex:1;text-align:center}
+@media(max-width:680px){
+ #demo.wide28[open]{width:100vw;height:100dvh;max-height:100dvh;border-radius:0}
+ .wide28 #dfoot{justify-content:space-between;gap:4px;padding-block:8px max(8px,env(safe-area-inset-bottom))}
+ .wide28 #dfoot span{order:-1;flex-basis:100%;text-align:left}
+}

@@ -160,13 +160,7 @@ one('#openReplay').onclick=()=>{
  modal('DeepDream · Sleep apnea research',f)
 }
 let current=null
-demos.forEach(b=>b.addEventListener('click',()=>{
- current=b
- if(!b.dataset.file)return
- active=b
- const f=document.createElement('iframe');f.title=b.dataset.name;f.sandbox='allow-scripts';f.src='assets/'+b.dataset.file+'.html'
- modal(b.dataset.name,f)
-}))
+demos.forEach(b=>b.addEventListener('click',()=>{current=b}))
 const rack=one('.rack'),toys=one('#playground'),ticks=one('.ticks'),layout=one('#layout'),launch=one('#launchDemo')
 let visible=demos.slice(),chosen=0,grid=false,start=null,drift=0,noClick=false
 const circle=(p,n)=>(p%n+n)%n
