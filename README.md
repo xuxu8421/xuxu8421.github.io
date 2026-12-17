@@ -1,6 +1,6 @@
 # Sizhang Xu — Portfolio
 
-[Visit the site](https://xuxu8421.github.io/)
+[Visit the site](https://sizhangxu.com/)
 
 A static portfolio covering software systems, AI evaluation, research, and product design. Built with HTML, CSS, and browser JavaScript; hosted on GitHub Pages.
 
