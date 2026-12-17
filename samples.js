@@ -254,60 +254,29 @@ function benchline(){
  })
 }
 
-function hush(){
- page('Hushline',`
-  <div class="poster"><img alt="" src="assets/Hushline.png">
-   <div class="dialogtext"><div class="mini">Room 7</div><h3 id="quote">I only went out with him for the money.</h3></div>
-  </div>
-  <div class="panel lab">
-   <p id="clue">Someone dropped this clip in the group chat. The person speaking is your date.</p>
-   <div class="options" id="listen"></div>
-   <div id="investigate"></div>
-  </div>`)
- const actions=$('#investigate'),listen=$('#listen')
- const clip=()=>voiceButton('jxshort.wav','Play the clip')
- listen.append(clip())
- function reveal(){
-  quiet()
-  $('#quote').textContent='The dare says, “I only went out with him for the money.” Wow. Who writes this stuff?'
-  $('#clue').textContent='She was reading a dare out loud. Now the group is asking what you found.'
-  const original=voiceButton('jxfull.wav','Play the original')
-  listen.replaceChildren(clip(),original)
-  original.focus({preventScroll:true})
-  function decide(line){
-   actions.replaceChildren()
-   const p=document.createElement('p')
-   p.textContent=line
-   actions.append(p,btn('Start over',hush))
-  }
-  actions.replaceChildren(
-   btn('Tell the group she was reading a dare.',()=>decide('You cleared up the quote and kept her recording private.'),'choice'),
-   btn('Share the whole recording with the group.',()=>decide('Everyone heard the missing words. They also got a copy of her voice note.'),'choice')
-  )
- }
- actions.append(
-  btn('Ask the sound engineer for the original.',reveal,'choice'),
-  btn('Ask her what she meant.',()=>{
-   $('#clue').textContent='“Did they send you the part where I read the card?”'
-   actions.replaceChildren(btn('Get the original recording.',reveal,'choice'))
-  },'choice')
- )
-}
-
-function suzzallo(){
- page('Suzzallo Nocturne')
+function preview(title,src,description,guide){
+ page(title)
  dlg.classList.add('wide28')
  const frame=document.createElement('iframe')
- frame.title='Suzzallo Library, a 3D study'
+ frame.title=description
  frame.sandbox='allow-scripts'
- frame.src='assets/Suzzallo-Nocturne.html'
+ frame.src=src
  main.append(frame)
  const hint=document.createElement('span')
- hint.textContent='Drag to look around. Choose 剖切 in the top menu for a cutaway.'
+ hint.textContent=guide
  foot.insertBefore(hint,foot.lastChild)
 }
 
-const demos={offbeat:office,roomfold,firstnote,hushline:hush,benchline,suzzallo}
+function lumo(){
+ preview('Lumo','assets/OSA.html','Lumo sleep buds and CAD prototypes',
+  'Choose a view, or open the earlier CAD studies to rotate the earbuds.')
+}
+function suzzallo(){
+ preview('Suzzallo Nocturne','assets/Suzzallo-Nocturne.html','Suzzallo Library, a 3D study',
+  'Drag to look around. Choose 剖切 in the top menu for a cutaway.')
+}
+
+const demos={offbeat:office,roomfold,firstnote,lumo,benchline,suzzallo}
 document.querySelectorAll('#playground [data-demo]').forEach(b=>{
  b.addEventListener('click',()=>demos[b.dataset.demo]())
 })
