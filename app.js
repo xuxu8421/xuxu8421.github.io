@@ -21,8 +21,8 @@
       grid.append(item);
     });
     const resume = document.getElementById('primaryResume');
-    resume.href = 'resumes/sizhang-xu-ai-product.pdf?v=20261029-refined';
-    resume.textContent = 'AI product resume';
+    resume.href = 'resumes/sizhang-xu-ai-product.pdf?v=13b8e00c1f8d';
+    resume.textContent = 'Résumé';
     if (updateURL) {
       const url = new URL(location.href);
       if (mode === 'engineering') url.searchParams.set('focus', 'engineering'); else url.searchParams.delete('focus');
