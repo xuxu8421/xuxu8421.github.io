@@ -39,8 +39,8 @@ footer{position:absolute;bottom:max(7.7%,calc(13px + env(safe-area-inset-bottom,
 #close{position:absolute;right:10px;top:10px;width:44px;height:44px;color:#8c5742;z-index:2}
 #close svg{width:17px}
 .ornament{color:#c5894e;width:118px;display:block;margin:0 auto 2.7vh}
-#address{font-family:inherit;font-size:25px;font-weight:500;letter-spacing:.11em;margin:0 0 2.4vh;padding-left:1em;color:#963b40}
-#paper p{font-size:17px;line-height:2.05;letter-spacing:.09em;font-weight:400;margin:0 0 2.8vh}
+#address{font-family:Georgia,"Songti SC","STSong",serif;font-size:clamp(21px,6vw,25px);font-weight:400;letter-spacing:.025em;margin:0 0 2.4vh;color:#963b40}
+#paper p{font-size:17px;line-height:2.05;letter-spacing:.09em;font-weight:400;padding-left:.85em;margin:0 0 2.8vh}
 #wish{display:inline-flex;min-height:44px;border-radius:32px;text-align:center;color:#fff4df;background:linear-gradient(140deg,#aa484b,#87293c);padding:0 23px 0 20px;font-size:15px;letter-spacing:.15em;gap:8px;box-shadow:0 4px 13px #953c391f}
 #wish svg{width:18px}
 @media (max-height:650px){footer{bottom:6.1%}#open{height:44px}.ornament{margin-bottom:12px}#address{margin-bottom:16px}#paper p{line-height:1.8;margin-bottom:14px}}
@@ -63,8 +63,8 @@ footer{position:absolute;bottom:max(7.7%,calc(13px + env(safe-area-inset-bottom,
 <article id="paper">
 <button id="close" aria-label="收起信件"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M4 20 20 4" fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="1.5"/></svg></button>
 <svg class="ornament" viewBox="0 0 128 24" aria-hidden="true" fill="currentColor"><path d="M1 12L43 11.3V12.7ZM127 12L85 11.3V12.7ZM64 0Q65 11 75 12Q65 13 64 24Q63 13 53 12Q63 11 64 0M48 9l2 3-2 3-2-3zM80 9l2 3-2 3-2-3z"/></svg>
-<h2 id="address">圣诞快乐！</h2>
-<p>送你一棵圣诞树。</p>
+<h2 id="address">Christina 和 Leo</h2>
+<p>圣诞快乐，开开心心！</p>
 <button id="wish"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2Q10.8 10 19 11Q10.8 12 10 21Q9 12 1 11Q9 10 10 2M19 14L20.3 17.5 24 19 20.3 20.1 19 24 17.7 20.1 14 19 17.7 17.5Z" fill="currentColor"/></svg>许个愿</button>
 </article>
 </div>
